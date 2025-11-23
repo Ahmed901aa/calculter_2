@@ -18,7 +18,7 @@ class calculatorBtn extends StatelessWidget {
         margin: EdgeInsets.all(2),
         child: ElevatedButton(
             style: ElevatedButton.styleFrom(
-              backgroundColor: Colors.grey,
+              backgroundColor: Colors.pink,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(0.0)
               )

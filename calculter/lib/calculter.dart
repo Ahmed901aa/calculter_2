@@ -18,7 +18,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.grey,
+        backgroundColor: Colors.pink,
         centerTitle: true,
         title: Text("Calculator",style:
         TextStyle(
@@ -34,7 +34,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
               alignment: AlignmentDirectional.centerEnd,
               padding: EdgeInsets.only(right: 10.0),
               child: Text("$res",style: TextStyle(
-                color: Colors.black,
+                color: Colors.pink,
                 fontSize: 20.0,
               ),),
             ),
